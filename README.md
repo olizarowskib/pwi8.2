@@ -1,2 +1,3 @@
 # pwi8.2
-Zamiana 
+Jakiś tekst który nic nie znaczy. 
+Lista 8 jest warta 7 punktów.
